@@ -251,6 +251,11 @@ rules:
   # 私有地址 / 局域网 —— 直连
   - RULE-SET,private,🎯 全球直连
 
+  # PikPak —— 全部走代理
+  - DOMAIN-SUFFIX,pikpak.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mypikpak.com,🚀 节点选择
+  - DOMAIN-KEYWORD,pikpak,🚀 节点选择
+
   # OpenAI
   - RULE-SET,openai,🤖 OpenAI
 
